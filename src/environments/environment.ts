@@ -1,17 +1,20 @@
 export const environment ={
     production:false,
     firebaseConfig : {
-    apiKey: "AIzaSyB9bSEJe6kiUlKTnwxIVtKeDlc1ujjt0oY",
-    authDomain: "stefy-7bef1.firebaseapp.com",
-    projectId: "stefy-7bef1",
-    storageBucket: "stefy-7bef1.firebasestorage.app",
-    messagingSenderId: "913492339751",
-    appId: "1:913492339751:web:2b52af28781501e823b202",
-    measurementId: "G-WEJH4FGHTK"
+    apiKey: "AIzaSyAJdnRRk2iltU4jJXp1rDaAI-fot2YZkk0",
+    authDomain: "angular-42978.firebaseapp.com",
+    projectId: "angular-42978",
+    storageBucket: "angular-42978.firebasestorage.app",
+    messagingSenderId: "301379571706",
+    appId: "1:301379571706:web:00d5aceff23f8dfff4de43",
+    measurementId: "G-QGWE7CEG41"
     },
         
         gemini:{
-        apiURL:"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent",
-        apiKey:"AIzaSyAOa2AFOmuPaMjDwtQwOHltSMbz4ye-0pk"
+        apiURL:"https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
+        apiKey:"AIzaSyAGgAJ4qxkpx1ETejWR8_xJK1tTcb7-w7w"
     }
 }
+
+
+
